@@ -25,10 +25,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for windows - '
@@ -75,4 +72,15 @@ class DefaultFirebaseOptions {
     storageBucket: 'quickdoodle-e386e.firebasestorage.app',
     iosBundleId: 'com.example.lovedGorod',
   );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyCxGmzOsV8xJHupNYfnvtbCGC-rH9k1GvY',
+    appId: '1:754431644910:ios:acc0191a980c593c168fff',
+    messagingSenderId: '754431644910',
+    projectId: 'quickdoodle-e386e',
+    databaseURL: 'https://quickdoodle-e386e-default-rtdb.firebaseio.com',
+    storageBucket: 'quickdoodle-e386e.firebasestorage.app',
+    iosBundleId: 'com.example.lovedGorod',
+  );
+
 }

@@ -43,11 +43,20 @@ dependencies:
   geolocator: ^13.0.0
   flutter_map_location_marker: ^9.0.0
   image_picker: ^1.0.7
-  firebase_core: ^4.4.0
+  firebase_core: any
+  auto_route: any
+  flutter_bloc: ^9.1.1
+  fpdart: ^1.2.0
+  firebase_auth: any
+  get_it: ^9.2.1
+  equatable: ^2.0.8
+  firebase_database: any
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  auto_route_generator: any
+  build_runner: any
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
